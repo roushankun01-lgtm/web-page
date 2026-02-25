@@ -1,0 +1,40 @@
+/* style.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+    background-color: #000000; /* Black background */
+    overflow: hidden; /* Scrollbar ko hide karne ke liye */
+}
+
+canvas {
+    display: block;
+}
+/* Text container ki styling */
+.text-overlay {
+  position: absolute;        /* Text ko canvas ke upar set karne ke liye */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Screen ke bilkul center mein lane ke liye */
+  z-index: 10;               /* Canvas ke aage (front) rakhne ke liye */
+  
+  /* Text ka design */
+  color: white;              /* Kyunki background dark hai */
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  
+  /* IMPORTANT: Taki mouse particles text ke aar-paar kaam karte rahein */
+  pointer-events: none;      
+}
+
+/* Optional: Headings ko bada aur bold karne ke liye */
+.text-overlay h1 {
+  font-size: 4rem;
+  margin: 0;
+  letter-spacing: 2px;
+}
